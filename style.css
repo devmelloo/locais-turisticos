@@ -12,7 +12,11 @@ main {
 
 #introduction {
   padding-top: 64px;
-  padding-bottom 64px;
+  padding-bottom: 64px;
+}
+
+#text {
+  padding-bottom: 8px;
 }
 
 h3 {
@@ -27,4 +31,30 @@ img {
 #description {
   font-style: italic;
   padding-top: 24px;
+}
+
+.h1-padding {
+  padding-top: 20px;
+}
+
+h2 {
+  font-size: 16px;
+  padding-bottom: 0px;
+}
+
+.without-space {
+  margin-top: 0;
+  margin-bottom: 0;
+}
+
+.blue {
+  color: blue;
+}
+
+ul, li::marker {
+  color: #333333;
+}
+
+section {
+  padding-bottom: 64px;
 }
