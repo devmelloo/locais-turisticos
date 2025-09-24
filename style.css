@@ -23,7 +23,7 @@ h3 {
   color: #E1624F;
 }
 
-img {
+.img {
   border-radius: 28px;
   width: 100%; 
 }
@@ -57,4 +57,28 @@ ul, li::marker {
 
 section {
   padding-bottom: 64px;
+}
+
+#pink {
+  color: #E5245E;
+}
+
+#orange {
+  color: #E95E10;
+}
+
+.divider {
+  width: 100%;
+  height: 1px;
+  margin: 36px 0;
+  background-color: #d9d9d9;
+}
+
+footer {
+  text-align: center;
+  padding-top: 65px;
+}
+
+footer img {
+  vertical-align: middle;
 }
